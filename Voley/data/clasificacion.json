@@ -74,6 +74,18 @@
     },
     {
       "pos": 7,
+      "equipo": "CV COLLADO VILLALBA C",
+      "pj": 7,
+      "pg": 3,
+      "pp": 4,
+      "sg": 13,
+      "sp": 15,
+      "pf": 563,
+      "pc": 576,
+      "pts": 9
+    },
+    {
+      "pos": 8,
       "equipo": "BERNADETTE A",
       "pj": 7,
       "pg": 2,
@@ -83,18 +95,6 @@
       "pf": 502,
       "pc": 547,
       "pts": 7
-    },
-    {
-      "pos": 8,
-      "equipo": "CV COLLADO VILLALBA C",
-      "pj": 6,
-      "pg": 2,
-      "pp": 4,
-      "sg": 10,
-      "sp": 15,
-      "pf": 488,
-      "pc": 540,
-      "pts": 6
     },
     {
       "pos": 9,
@@ -123,13 +123,13 @@
     {
       "pos": 11,
       "equipo": "CV BULLDOGS B B",
-      "pj": 6,
+      "pj": 7,
       "pg": 0,
-      "pp": 6,
+      "pp": 7,
       "sg": null,
-      "sp": 18,
-      "pf": 222,
-      "pc": 450,
+      "sp": 21,
+      "pf": 258,
+      "pc": 525,
       "pts": 0
     }
   ]
