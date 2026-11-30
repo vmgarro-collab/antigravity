@@ -491,6 +491,16 @@
       "jornada": 43658
     },
     {
+      "local": "CD SAN IGNACIO A",
+      "visitante": "BERNADETTE A",
+      "resultado": "13:00",
+      "jugado": false,
+      "fecha": "12/12/2026",
+      "hora": "13:00",
+      "campo": "MARIA DE VILLOTA",
+      "jornada": 43659
+    },
+    {
       "local": "CV COLLADO VILLALBA C",
       "visitante": "CLUB VOLEIBOL TORRELODONES D",
       "resultado": "–",
@@ -513,16 +523,6 @@
     {
       "local": "B. M. 2 DE MAYO",
       "visitante": "ABV BOADILLA B B",
-      "resultado": "–",
-      "jugado": false,
-      "fecha": "13/12/2026",
-      "hora": "",
-      "campo": "",
-      "jornada": 43659
-    },
-    {
-      "local": "CD SAN IGNACIO A",
-      "visitante": "BERNADETTE A",
       "resultado": "–",
       "jugado": false,
       "fecha": "13/12/2026",
