@@ -493,51 +493,31 @@
     {
       "local": "CD SAN IGNACIO A",
       "visitante": "BERNADETTE A",
-      "resultado": "13:00",
+      "resultado": "11:30",
       "jugado": false,
       "fecha": "12/12/2026",
-      "hora": "13:00",
+      "hora": "11:30",
       "campo": "MARIA DE VILLOTA",
-      "jornada": 43659
-    },
-    {
-      "local": "CV COLLADO VILLALBA C",
-      "visitante": "CLUB VOLEIBOL TORRELODONES D",
-      "resultado": "–",
-      "jugado": false,
-      "fecha": "13/12/2026",
-      "hora": "",
-      "campo": "",
       "jornada": 43659
     },
     {
       "local": "CV GUADARRAMA A",
       "visitante": "CV BULLDOGS B B",
-      "resultado": "–",
+      "resultado": "16:30",
       "jugado": false,
-      "fecha": "13/12/2026",
-      "hora": "",
-      "campo": "",
+      "fecha": "12/12/2026",
+      "hora": "16:30",
+      "campo": "COLEGIO PUBLICO VILLA DE GUADARRAMA",
       "jornada": 43659
     },
     {
       "local": "B. M. 2 DE MAYO",
       "visitante": "ABV BOADILLA B B",
-      "resultado": "–",
+      "resultado": "18:00",
       "jugado": false,
-      "fecha": "13/12/2026",
-      "hora": "",
-      "campo": "",
-      "jornada": 43659
-    },
-    {
-      "local": "ANCORA GALAPAGAR",
-      "visitante": "CLUB VOLEIBOL TORRELODONES C",
-      "resultado": "–",
-      "jugado": false,
-      "fecha": "13/12/2026",
-      "hora": "",
-      "campo": "",
+      "fecha": "12/12/2026",
+      "hora": "18:00",
+      "campo": "AMANECER, COLEGIO",
       "jornada": 43659
     },
     {
@@ -548,6 +528,26 @@
       "fecha": "13/12/2026",
       "hora": "",
       "campo": "",
+      "jornada": 43659
+    },
+    {
+      "local": "CV COLLADO VILLALBA C",
+      "visitante": "CLUB VOLEIBOL TORRELODONES D",
+      "resultado": "10:00",
+      "jugado": false,
+      "fecha": "13/12/2026",
+      "hora": "10:00",
+      "campo": "MARIANO BENLLIURE, COLEGIO PUBLICO",
+      "jornada": 43659
+    },
+    {
+      "local": "ANCORA GALAPAGAR",
+      "visitante": "CLUB VOLEIBOL TORRELODONES C",
+      "resultado": "15:15",
+      "jugado": false,
+      "fecha": "13/12/2026",
+      "hora": "15:15",
+      "campo": "POLIDEPORTIVO MUNICIPAL DE GALAPAGAR",
       "jornada": 43659
     },
     {
