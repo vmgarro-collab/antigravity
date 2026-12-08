@@ -582,31 +582,31 @@
   {
     "local": "ABV BOADILLA B B",
     "visitante": "CD SAN IGNACIO A",
-    "resultado": "–",
+    "resultado": "11:00",
     "jugado": false,
     "fecha": "20/12/2026",
-    "hora": "",
-    "campo": "",
+    "hora": "11:00",
+    "campo": "CEIP PRINCIPE DON FELIPE",
     "jornada": 43660
   },
   {
     "local": "CV BULLDOGS B B",
     "visitante": "B. M. 2 DE MAYO",
-    "resultado": "–",
+    "resultado": "12:00",
     "jugado": false,
     "fecha": "20/12/2026",
-    "hora": "",
-    "campo": "",
+    "hora": "12:00",
+    "campo": "UNIVERSIDAD CAMILO JOSE CELA, PABELLON",
     "jornada": 43660
   },
   {
     "local": "CV COLLADO VILLALBA C",
     "visitante": "CV GUADARRAMA A",
-    "resultado": "–",
+    "resultado": "12:00",
     "jugado": false,
     "fecha": "20/12/2026",
-    "hora": "",
-    "campo": "",
+    "hora": "12:00",
+    "campo": "ANTONIO MACHADO, COLEGIO",
     "jornada": 43660
   },
   {
