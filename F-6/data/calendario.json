@@ -1,1 +1,457 @@
-[]
+[
+  {
+    "jornada": 6,
+    "fecha": "13/12/2026",
+    "hora": "10:00",
+    "local": "PREVISEGUR",
+    "visitante": "SPORTING SARRIA"
+  },
+  {
+    "jornada": 6,
+    "fecha": "13/12/2026",
+    "hora": "11:00",
+    "local": "TROPICAL",
+    "visitante": "BOCA SENIOR"
+  },
+  {
+    "jornada": 6,
+    "fecha": "13/12/2026",
+    "hora": "12:00",
+    "local": "RAYO PILAR",
+    "visitante": "RCD CAMBADOS"
+  },
+  {
+    "jornada": 6,
+    "fecha": "13/12/2026",
+    "hora": "13:00",
+    "local": "RAYO HUESCA",
+    "visitante": "SACONIA 2.0"
+  },
+  {
+    "jornada": 6,
+    "fecha": "13/12/2026",
+    "hora": "14:00",
+    "local": "EL PARAGUAS",
+    "visitante": "CHAOX F.C"
+  },
+  {
+    "jornada": 7,
+    "fecha": "20/12/2026",
+    "hora": "10:00",
+    "local": "RAYO PILAR",
+    "visitante": "EL PARAGUAS"
+  },
+  {
+    "jornada": 7,
+    "fecha": "20/12/2026",
+    "hora": "11:00",
+    "local": "PREVISEGUR",
+    "visitante": "SACONIA 2.0"
+  },
+  {
+    "jornada": 7,
+    "fecha": "20/12/2026",
+    "hora": "12:00",
+    "local": "TROPICAL",
+    "visitante": "RCD CAMBADOS"
+  },
+  {
+    "jornada": 7,
+    "fecha": "20/12/2026",
+    "hora": "13:00",
+    "local": "SPORTING SARRIA",
+    "visitante": "BOCA SENIOR"
+  },
+  {
+    "jornada": 7,
+    "fecha": "20/12/2026",
+    "hora": "14:00",
+    "local": "RAYO HUESCA",
+    "visitante": "CHAOX F.C"
+  },
+  {
+    "jornada": 8,
+    "fecha": "10/01/2027",
+    "hora": "10:00",
+    "local": "BOCA SENIOR",
+    "visitante": "RCD CAMBADOS"
+  },
+  {
+    "jornada": 8,
+    "fecha": "10/01/2027",
+    "hora": "11:00",
+    "local": "SACONIA 2.0",
+    "visitante": "SPORTING SARRIA"
+  },
+  {
+    "jornada": 8,
+    "fecha": "10/01/2027",
+    "hora": "12:00",
+    "local": "PREVISEGUR",
+    "visitante": "CHAOX F.C"
+  },
+  {
+    "jornada": 8,
+    "fecha": "10/01/2027",
+    "hora": "13:00",
+    "local": "TROPICAL",
+    "visitante": "EL PARAGUAS"
+  },
+  {
+    "jornada": 8,
+    "fecha": "10/01/2027",
+    "hora": "14:00",
+    "local": "RAYO HUESCA",
+    "visitante": "RAYO PILAR"
+  },
+  {
+    "jornada": 9,
+    "fecha": "17/01/2027",
+    "hora": "10:00",
+    "local": "SACONIA 2.0",
+    "visitante": "CHAOX F.C"
+  },
+  {
+    "jornada": 9,
+    "fecha": "17/01/2027",
+    "hora": "11:00",
+    "local": "BOCA SENIOR",
+    "visitante": "EL PARAGUAS"
+  },
+  {
+    "jornada": 9,
+    "fecha": "17/01/2027",
+    "hora": "12:00",
+    "local": "TROPICAL",
+    "visitante": "RAYO HUESCA"
+  },
+  {
+    "jornada": 9,
+    "fecha": "17/01/2027",
+    "hora": "13:00",
+    "local": "PREVISEGUR",
+    "visitante": "RAYO PILAR"
+  },
+  {
+    "jornada": 9,
+    "fecha": "17/01/2027",
+    "hora": "14:00",
+    "local": "SPORTING SARRIA",
+    "visitante": "RCD CAMBADOS"
+  },
+  {
+    "jornada": 10,
+    "fecha": "24/01/2027",
+    "hora": "10:00",
+    "local": "RAYO HUESCA",
+    "visitante": "BOCA SENIOR"
+  },
+  {
+    "jornada": 10,
+    "fecha": "24/01/2027",
+    "hora": "11:00",
+    "local": "EL PARAGUAS",
+    "visitante": "RCD CAMBADOS"
+  },
+  {
+    "jornada": 10,
+    "fecha": "24/01/2027",
+    "hora": "12:00",
+    "local": "RAYO PILAR",
+    "visitante": "SACONIA 2.0"
+  },
+  {
+    "jornada": 10,
+    "fecha": "24/01/2027",
+    "hora": "13:00",
+    "local": "CHAOX F.C",
+    "visitante": "SPORTING SARRIA"
+  },
+  {
+    "jornada": 10,
+    "fecha": "24/01/2027",
+    "hora": "14:00",
+    "local": "TROPICAL",
+    "visitante": "PREVISEGUR"
+  },
+  {
+    "jornada": 11,
+    "fecha": "31/01/2027",
+    "hora": "10:00",
+    "local": "TROPICAL",
+    "visitante": "SACONIA 2.0"
+  },
+  {
+    "jornada": 11,
+    "fecha": "31/01/2027",
+    "hora": "11:00",
+    "local": "RAYO PILAR",
+    "visitante": "CHAOX F.C"
+  },
+  {
+    "jornada": 11,
+    "fecha": "31/01/2027",
+    "hora": "12:00",
+    "local": "SPORTING SARRIA",
+    "visitante": "EL PARAGUAS"
+  },
+  {
+    "jornada": 11,
+    "fecha": "31/01/2027",
+    "hora": "13:00",
+    "local": "RAYO HUESCA",
+    "visitante": "RCD CAMBADOS"
+  },
+  {
+    "jornada": 11,
+    "fecha": "31/01/2027",
+    "hora": "14:00",
+    "local": "PREVISEGUR",
+    "visitante": "BOCA SENIOR"
+  },
+  {
+    "jornada": 12,
+    "fecha": "07/02/2027",
+    "hora": "10:00",
+    "local": "RAYO PILAR",
+    "visitante": "SPORTING SARRIA"
+  },
+  {
+    "jornada": 12,
+    "fecha": "07/02/2027",
+    "hora": "11:00",
+    "local": "PREVISEGUR",
+    "visitante": "RCD CAMBADOS"
+  },
+  {
+    "jornada": 12,
+    "fecha": "07/02/2027",
+    "hora": "12:00",
+    "local": "RAYO HUESCA",
+    "visitante": "EL PARAGUAS"
+  },
+  {
+    "jornada": 12,
+    "fecha": "07/02/2027",
+    "hora": "13:00",
+    "local": "BOCA SENIOR",
+    "visitante": "SACONIA 2.0"
+  },
+  {
+    "jornada": 12,
+    "fecha": "07/02/2027",
+    "hora": "14:00",
+    "local": "TROPICAL",
+    "visitante": "CHAOX F.C"
+  },
+  {
+    "jornada": 13,
+    "fecha": "14/02/2027",
+    "hora": "10:00",
+    "local": "PREVISEGUR",
+    "visitante": "EL PARAGUAS"
+  },
+  {
+    "jornada": 13,
+    "fecha": "14/02/2027",
+    "hora": "11:00",
+    "local": "SPORTING SARRIA",
+    "visitante": "RAYO HUESCA"
+  },
+  {
+    "jornada": 13,
+    "fecha": "14/02/2027",
+    "hora": "12:00",
+    "local": "BOCA SENIOR",
+    "visitante": "CHAOX F.C"
+  },
+  {
+    "jornada": 13,
+    "fecha": "14/02/2027",
+    "hora": "13:00",
+    "local": "TROPICAL",
+    "visitante": "RAYO PILAR"
+  },
+  {
+    "jornada": 13,
+    "fecha": "14/02/2027",
+    "hora": "14:00",
+    "local": "SACONIA 2.0",
+    "visitante": "RCD CAMBADOS"
+  },
+  {
+    "jornada": 14,
+    "fecha": "21/02/2027",
+    "hora": "10:00",
+    "local": "TROPICAL",
+    "visitante": "SPORTING SARRIA"
+  },
+  {
+    "jornada": 14,
+    "fecha": "21/02/2027",
+    "hora": "11:00",
+    "local": "BOCA SENIOR",
+    "visitante": "RAYO PILAR"
+  },
+  {
+    "jornada": 14,
+    "fecha": "21/02/2027",
+    "hora": "12:00",
+    "local": "PREVISEGUR",
+    "visitante": "RAYO HUESCA"
+  },
+  {
+    "jornada": 14,
+    "fecha": "21/02/2027",
+    "hora": "13:00",
+    "local": "RCD CAMBADOS",
+    "visitante": "CHAOX F.C"
+  },
+  {
+    "jornada": 14,
+    "fecha": "21/02/2027",
+    "hora": "14:00",
+    "local": "SACONIA 2.0",
+    "visitante": "EL PARAGUAS"
+  },
+  {
+    "jornada": 15,
+    "fecha": "28/02/2027",
+    "hora": "10:00",
+    "local": "BOCA SENIOR",
+    "visitante": "TROPICAL"
+  },
+  {
+    "jornada": 15,
+    "fecha": "28/02/2027",
+    "hora": "11:00",
+    "local": "SACONIA 2.0",
+    "visitante": "RAYO HUESCA"
+  },
+  {
+    "jornada": 15,
+    "fecha": "28/02/2027",
+    "hora": "12:00",
+    "local": "SPORTING SARRIA",
+    "visitante": "PREVISEGUR"
+  },
+  {
+    "jornada": 15,
+    "fecha": "28/02/2027",
+    "hora": "13:00",
+    "local": "CHAOX F.C",
+    "visitante": "EL PARAGUAS"
+  },
+  {
+    "jornada": 15,
+    "fecha": "28/02/2027",
+    "hora": "14:00",
+    "local": "RCD CAMBADOS",
+    "visitante": "RAYO PILAR"
+  },
+  {
+    "jornada": 16,
+    "fecha": "07/03/2027",
+    "hora": "10:00",
+    "local": "CHAOX F.C",
+    "visitante": "RAYO HUESCA"
+  },
+  {
+    "jornada": 16,
+    "fecha": "07/03/2027",
+    "hora": "11:00",
+    "local": "RCD CAMBADOS",
+    "visitante": "TROPICAL"
+  },
+  {
+    "jornada": 16,
+    "fecha": "07/03/2027",
+    "hora": "12:00",
+    "local": "EL PARAGUAS",
+    "visitante": "RAYO PILAR"
+  },
+  {
+    "jornada": 16,
+    "fecha": "07/03/2027",
+    "hora": "13:00",
+    "local": "SACONIA 2.0",
+    "visitante": "PREVISEGUR"
+  },
+  {
+    "jornada": 16,
+    "fecha": "07/03/2027",
+    "hora": "14:00",
+    "local": "BOCA SENIOR",
+    "visitante": "SPORTING SARRIA"
+  },
+  {
+    "jornada": 17,
+    "fecha": "14/03/2027",
+    "hora": "10:00",
+    "local": "CHAOX F.C",
+    "visitante": "PREVISEGUR"
+  },
+  {
+    "jornada": 17,
+    "fecha": "14/03/2027",
+    "hora": "11:00",
+    "local": "SPORTING SARRIA",
+    "visitante": "SACONIA 2.0"
+  },
+  {
+    "jornada": 17,
+    "fecha": "14/03/2027",
+    "hora": "12:00",
+    "local": "RCD CAMBADOS",
+    "visitante": "BOCA SENIOR"
+  },
+  {
+    "jornada": 17,
+    "fecha": "14/03/2027",
+    "hora": "13:00",
+    "local": "EL PARAGUAS",
+    "visitante": "TROPICAL"
+  },
+  {
+    "jornada": 17,
+    "fecha": "14/03/2027",
+    "hora": "14:00",
+    "local": "RAYO PILAR",
+    "visitante": "RAYO HUESCA"
+  },
+  {
+    "jornada": 18,
+    "fecha": "04/04/2027",
+    "hora": "10:00",
+    "local": "EL PARAGUAS",
+    "visitante": "BOCA SENIOR"
+  },
+  {
+    "jornada": 18,
+    "fecha": "04/04/2027",
+    "hora": "11:00",
+    "local": "RAYO PILAR",
+    "visitante": "PREVISEGUR"
+  },
+  {
+    "jornada": 18,
+    "fecha": "04/04/2027",
+    "hora": "12:00",
+    "local": "CHAOX F.C",
+    "visitante": "SACONIA 2.0"
+  },
+  {
+    "jornada": 18,
+    "fecha": "04/04/2027",
+    "hora": "13:00",
+    "local": "RCD CAMBADOS",
+    "visitante": "SPORTING SARRIA"
+  },
+  {
+    "jornada": 18,
+    "fecha": "04/04/2027",
+    "hora": "14:00",
+    "local": "RAYO HUESCA",
+    "visitante": "TROPICAL"
+  }
+]
