@@ -39,14 +39,14 @@
     {
       "pos": 4,
       "equipo": "CV GUADARRAMA A",
-      "pj": 7,
-      "pg": 5,
+      "pj": 8,
+      "pg": 6,
       "pp": 2,
-      "sg": 16,
+      "sg": 19,
       "sp": 11,
-      "pf": 620,
-      "pc": 575,
-      "pts": 14
+      "pf": 695,
+      "pc": 612,
+      "pts": 17
     },
     {
       "pos": 5,
@@ -123,13 +123,13 @@
     {
       "pos": 11,
       "equipo": "CV BULLDOGS B B",
-      "pj": 7,
+      "pj": 8,
       "pg": 0,
-      "pp": 7,
+      "pp": 8,
       "sg": null,
-      "sp": 21,
-      "pf": 258,
-      "pc": 525,
+      "sp": 24,
+      "pf": 295,
+      "pc": 600,
       "pts": 0
     }
   ]
