@@ -50,6 +50,18 @@
     },
     {
       "pos": 5,
+      "equipo": "CD SAN IGNACIO A",
+      "pj": 8,
+      "pg": 4,
+      "pp": 4,
+      "sg": 16,
+      "sp": 15,
+      "pf": 685,
+      "pc": 685,
+      "pts": 12
+    },
+    {
+      "pos": 6,
       "equipo": "ABV BOADILLA B B",
       "pj": 7,
       "pg": 3,
@@ -59,18 +71,6 @@
       "pf": 506,
       "pc": 493,
       "pts": 10
-    },
-    {
-      "pos": 6,
-      "equipo": "CD SAN IGNACIO A",
-      "pj": 7,
-      "pg": 3,
-      "pp": 4,
-      "sg": 13,
-      "sp": 14,
-      "pf": 587,
-      "pc": 598,
-      "pts": 9
     },
     {
       "pos": 7,
@@ -87,13 +87,13 @@
     {
       "pos": 8,
       "equipo": "BERNADETTE A",
-      "pj": 7,
+      "pj": 8,
       "pg": 2,
-      "pp": 5,
-      "sg": 9,
-      "sp": 16,
-      "pf": 502,
-      "pc": 547,
+      "pp": 6,
+      "sg": 10,
+      "sp": 19,
+      "pf": 589,
+      "pc": 645,
       "pts": 7
     },
     {
