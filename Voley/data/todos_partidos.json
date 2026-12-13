@@ -532,8 +532,8 @@
   {
     "local": "CV COLLADO VILLALBA C",
     "visitante": "CLUB VOLEIBOL TORRELODONES D",
-    "resultado": "14:30",
-    "jugado": false,
+    "resultado": "3-1",
+    "jugado": true,
     "fecha": "13/12/2026",
     "hora": "14:30",
     "campo": "TORRELODONES, POLIDEPORTIVO MUNICIPAL",
@@ -542,8 +542,8 @@
   {
     "local": "ANCORA GALAPAGAR",
     "visitante": "CLUB VOLEIBOL TORRELODONES C",
-    "resultado": "15:15",
-    "jugado": false,
+    "resultado": "0-3",
+    "jugado": true,
     "fecha": "13/12/2026",
     "hora": "15:15",
     "campo": "POLIDEPORTIVO MUNICIPAL DE GALAPAGAR",
