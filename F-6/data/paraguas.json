@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "pos": 6,
+    "jugador": "Victor Manuel GARRO PEREZ",
+    "equipo": "EL PARAGUAS",
+    "goles": 9,
+    "partidos": null,
+    "paraguas": true
+  }
+]
