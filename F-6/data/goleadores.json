@@ -41,6 +41,22 @@
   },
   {
     "pos": 6,
+    "jugador": "Daniel Iglesias Fernández",
+    "equipo": "SPORTING SARRIA",
+    "goles": 10,
+    "partidos": null,
+    "paraguas": false
+  },
+  {
+    "pos": 7,
+    "jugador": "Oscar LORENZO GONZALEZ",
+    "equipo": "BOCA SENIOR",
+    "goles": 10,
+    "partidos": null,
+    "paraguas": false
+  },
+  {
+    "pos": 8,
     "jugador": "Victor Manuel GARRO PEREZ",
     "equipo": "EL PARAGUAS",
     "goles": 9,
@@ -48,7 +64,7 @@
     "paraguas": true
   },
   {
-    "pos": 7,
+    "pos": 9,
     "jugador": "Juan Antonio PEREZ MAYORAL",
     "equipo": "SACONIA 2.0",
     "goles": 9,
@@ -56,7 +72,7 @@
     "paraguas": false
   },
   {
-    "pos": 8,
+    "pos": 10,
     "jugador": "José Luis Pérez",
     "equipo": "RCD CAMBADOS",
     "goles": 9,
@@ -64,15 +80,15 @@
     "paraguas": false
   },
   {
-    "pos": 9,
-    "jugador": "Oscar LORENZO GONZALEZ",
-    "equipo": "BOCA SENIOR",
+    "pos": 11,
+    "jugador": "Ruben CALETRIO BAEZ",
+    "equipo": "SPORTING SARRIA",
     "goles": 8,
     "partidos": null,
     "paraguas": false
   },
   {
-    "pos": 10,
+    "pos": 12,
     "jugador": "Mohamed Salmoun Haidour",
     "equipo": "SPORTING SARRIA",
     "goles": 8,
@@ -80,25 +96,9 @@
     "paraguas": false
   },
   {
-    "pos": 11,
-    "jugador": "Ruben CALETRIO BAEZ",
-    "equipo": "SPORTING SARRIA",
-    "goles": 7,
-    "partidos": null,
-    "paraguas": false
-  },
-  {
-    "pos": 12,
+    "pos": 13,
     "jugador": "Ahmed Gharmi Jebili",
     "equipo": "RAYO PILAR",
-    "goles": 7,
-    "partidos": null,
-    "paraguas": false
-  },
-  {
-    "pos": 13,
-    "jugador": "Daniel Iglesias Fernández",
-    "equipo": "SPORTING SARRIA",
     "goles": 7,
     "partidos": null,
     "paraguas": false
@@ -129,6 +129,14 @@
   },
   {
     "pos": 17,
+    "jugador": "Ruben GARRIDO GORDO",
+    "equipo": "SPORTING SARRIA",
+    "goles": 6,
+    "partidos": null,
+    "paraguas": false
+  },
+  {
+    "pos": 18,
     "jugador": "Pedro Inocencio Rodríguez",
     "equipo": "CHAOX F.C",
     "goles": 6,
@@ -136,26 +144,18 @@
     "paraguas": false
   },
   {
-    "pos": 18,
-    "jugador": "Victor Manuel Ojeda",
-    "equipo": "RCD CAMBADOS",
+    "pos": 19,
+    "jugador": "Antonio JIMENEZ GALAN",
+    "equipo": "SPORTING SARRIA",
     "goles": 6,
     "partidos": null,
     "paraguas": false
   },
   {
-    "pos": 19,
-    "jugador": "Daniel BOEDO",
-    "equipo": "CHAOX F.C",
-    "goles": 5,
-    "partidos": null,
-    "paraguas": false
-  },
-  {
     "pos": 20,
-    "jugador": "Ruben GARRIDO GORDO",
-    "equipo": "SPORTING SARRIA",
-    "goles": 5,
+    "jugador": "Victor Manuel Ojeda",
+    "equipo": "RCD CAMBADOS",
+    "goles": 6,
     "partidos": null,
     "paraguas": false
   }
