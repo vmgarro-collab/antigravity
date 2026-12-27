@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "pos": 6,
+    "jugador": "Victor Manuel GARRO PEREZ",
+    "equipo": "EL PARAGUAS",
+    "goles": 10,
+    "partidos": null,
+    "paraguas": true
+  },
+  {
+    "pos": 15,
+    "jugador": "Daniel GOMEZ GANCEDO",
+    "equipo": "EL PARAGUAS",
+    "goles": 7,
+    "partidos": null,
+    "paraguas": true
+  }
+]
